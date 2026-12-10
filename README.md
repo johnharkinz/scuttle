@@ -6,7 +6,7 @@ You give it two snapshots of one page: the HTML the server sends before any Java
 
 Scuttle v1 is a local command-line experiment. It reads snapshot files you capture yourself. It doesn't fetch pages or drive a browser.
 
-There is also a browser extension for Chrome, Edge and Firefox, in development, that captures both snapshots of the page you're viewing and compares them in your browser. See [Extension](#extension).
+There is also a browser extension for Chrome, Firefox and Edge that captures both snapshots of the page you're viewing and compares them in your browser. See [Extension](#extension).
 
 ## Requirements
 
@@ -73,6 +73,12 @@ The extension in `extension/` runs the same comparison on the page you're viewin
 - **Initial snapshot:** a fetch of the tab's URL straight afterwards, with cookies and caching off. This is what the server sends to your browser, not what a crawler gets.
 - **Blocked fetch:** a non-2xx response, a non-HTML response or a recognised bot challenge (Cloudflare, Imperva) is reported as *fetch without JavaScript blocked*, with the reason and no findings.
 - **The report** shows the CLI report's findings and groups, plus the capture conditions: both URLs, both times and the gap between them, the time since the page loaded, `readyState`, viewport and user agent. Signed-in state and consent choices are not controlled.
+
+Install it from your browser's store. Your browser keeps it up to date.
+
+- [Chrome Web Store](https://chromewebstore.google.com/detail/scuttle/mphdepnpnlljimmbcleonceggfiiallg), also for Brave, Vivaldi, Opera and Arc
+- [Firefox Add-ons](https://addons.mozilla.org/firefox/addon/scuttle/)
+- [Edge Add-ons](https://microsoftedge.microsoft.com/addons/detail/scuttle/lgnebkedckomfcalidmmfnienkhaofna)
 
 The pages follow `camas-design` DEC-006, and the fonts are bundled in `extension/fonts/`, so nothing is fetched to show them.
 
